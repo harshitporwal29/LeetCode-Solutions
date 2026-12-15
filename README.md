@@ -7,6 +7,7 @@ Daily LeetCode practice using Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0001-two-sum/) | Easy |
+| [0035-search-insert-position](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0075-sort-colors](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0075-sort-colors/) | Medium |
 | [0283-move-zeroes](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0704-binary-search](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
@@ -34,5 +35,6 @@ Daily LeetCode practice using Java
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0035-search-insert-position](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0704-binary-search](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
 <!---LeetCode Topics End-->
