@@ -7,6 +7,7 @@ Daily LeetCode practice using Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0001-two-sum/) | Easy |
+| [0033-search-in-rotated-sorted-array](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0075-sort-colors](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0075-sort-colors/) | Medium |
 | [0283-move-zeroes](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0283-move-zeroes/) | Easy |
@@ -36,6 +37,7 @@ Daily LeetCode practice using Java
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0374-guess-number-higher-or-lower](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 | [0704-binary-search](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
