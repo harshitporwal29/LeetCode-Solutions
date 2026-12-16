@@ -11,6 +11,7 @@ Daily LeetCode practice using Java
 | [0075-sort-colors](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0075-sort-colors/) | Medium |
 | [0283-move-zeroes](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0704-binary-search](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
+| [1539-kth-missing-positive-number](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/1539-kth-missing-positive-number/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -38,6 +39,7 @@ Daily LeetCode practice using Java
 | [0035-search-insert-position](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0374-guess-number-higher-or-lower](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 | [0704-binary-search](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
+| [1539-kth-missing-positive-number](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/1539-kth-missing-positive-number/) | Easy |
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
