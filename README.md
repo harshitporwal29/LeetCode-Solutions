@@ -36,5 +36,10 @@ Daily LeetCode practice using Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0035-search-insert-position/) | Easy |
+| [0374-guess-number-higher-or-lower](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 | [0704-binary-search](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 <!---LeetCode Topics End-->
