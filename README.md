@@ -9,6 +9,7 @@ Daily LeetCode practice using Java
 | [0001-two-sum](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0001-two-sum/) | Easy |
 | [0033-search-in-rotated-sorted-array](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0035-search-insert-position/) | Easy |
+| [0053-maximum-subarray](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0053-maximum-subarray/) | Medium |
 | [0075-sort-colors](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0075-sort-colors/) | Medium |
 | [0169-majority-element](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 | [0283-move-zeroes](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0283-move-zeroes/) | Easy |
@@ -52,6 +53,7 @@ Daily LeetCode practice using Java
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0053-maximum-subarray](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0053-maximum-subarray/) | Medium |
 | [0169-majority-element](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
@@ -61,4 +63,8 @@ Daily LeetCode practice using Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0053-maximum-subarray](https://github.com/harshitporwal29/LeetCode-Solutions/tree/main/0053-maximum-subarray/) | Medium |
 <!---LeetCode Topics End-->
