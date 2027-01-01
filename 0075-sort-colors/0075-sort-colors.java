@@ -1,37 +1,30 @@
 class Solution {
     public void sortColors(int[] nums) {
-        int Zeroes=0;
+        int Zeoroes=0;
         int Ones=0;
-        int Twoes=0;
+        
         for(int i=0;i<nums.length;i++)
         {
             if(nums[i]==0)
             {
-                Zeroes++;
+                Zeoroes++;
             }
-            else if(nums[i]==1)
+            if(nums[i]==1)
             {
                 Ones++;
             }
-            else
-            {
-                Twoes++;
-            }
         }
-        for(int i=0;i<nums.length;i++)
+        for(int j=0;j<Zeoroes;j++)
         {
-            if(i<Zeroes)
-            {
-                nums[i]=0;
-            }
-            else if(i<Ones+Zeroes)
-            {
-                nums[i]=1;
-            }
-            else if(i<Twoes+Ones+Zeroes)
-            {
-                nums[i]=2;
-            }
+            nums[j]=0;
+        }
+        for(int k=Zeoroes;k<Zeoroes+Ones;k++)
+        {
+            nums[k]=1;
+        }
+        for(int l=Zeoroes+Ones;l<nums.length;l++)
+        {
+            nums[l]=2;
         }
     }
 }
